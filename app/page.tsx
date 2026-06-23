@@ -467,8 +467,7 @@ export default function HomePage() {
                   className="flex flex-col items-start gap-3"
                 >
                   <div className="p-2.5 rounded-xl bg-indigo-50 text-indigo-600">
-                    <Icon size={20} />
-                  </div>
+                    <Icon size={20} />Every product is vetted by our curation team. We stand behind every item.</div>
                   <div>
                     <h3 className="text-sm font-semibold text-slate-900 mb-1">
                       {vp.title}
