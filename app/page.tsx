@@ -357,7 +357,7 @@ export default function HomePage() {
             >
               Objects worth
               <br />
-              <span className="text-indigo-600">living with.</span>
+              <span className="text-indigo-600">Curated for the discerning eye. We source from independent makers who believe that everyday objects should be beautiful, durable.</span>
             </motion.h1>
 
             <motion.p
