@@ -391,6 +391,7 @@ export default function HomePage() {
                   document.querySelector("#collections")?.scrollIntoView({ behavior: "smooth" });
                 }}
                 className="inline-flex items-center gap-2 px-6 py-3 bg-white border border-black/10 text-slate-700 font-semibold rounded-xl hover:bg-slate-50 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+              style={{ color: "#1a68d5" }}
               >
                 Browse Collections
               </motion.a>
